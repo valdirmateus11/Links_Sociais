@@ -1,0 +1,56 @@
+*{
+    color: white;
+    margin: 0px;
+    padding: 0px;
+    font-family: Inter;
+}
+@font-face {
+    font-family: Inter;
+    src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: hsl(0, 0%, 8%);
+    position: relative;
+}
+main{
+    padding: 30px;
+    width: 250px;
+    height: 450px;
+    background-color: hsl(0, 0%, 12%);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+}
+img{
+    width: 80px;
+}
+h2, h4{
+    padding: 3px;
+}
+h4{
+    color: hsl(75, 94%, 57%);
+}
+p{
+    font-weight: light;
+    margin: 25px;
+}
+li{
+    border-radius: 5px;
+    background-color: hsl(0, 0%, 20%);
+    padding: 8px;
+    margin: 15px;
+    list-style: none;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+}
+li:hover{
+    background-color: hsl(75, 71%, 47%);
+    color: hsl(0, 0%, 8%);
+}
